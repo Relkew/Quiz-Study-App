@@ -1,0 +1,21 @@
+TOPIC: Subject or Chapter Name (Optional)
+Q: Enter your first multiple-choice question here?
+IMAGE: none
+A: First answer option
+B: Second answer option
+C: Third answer option
+D: Fourth answer option
+E: Fifth answer option (optional)
+ANSWER: B
+EXPLANATION: Explain why B is the correct answer here. This appears in the "See What You Got Wrong" review screen.
+---
+TOPIC: Subject or Chapter Name (Optional)
+Q: Enter a second question that includes a diagram or image from your images/ folder?
+IMAGE: example_diagram.png
+A: First answer option
+B: Second answer option
+C: Third answer option
+D: Fourth answer option
+ANSWER: A
+EXPLANATION: Explain why A is the correct answer here.
+---
